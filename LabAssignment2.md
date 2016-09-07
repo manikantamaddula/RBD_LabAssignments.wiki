@@ -13,14 +13,14 @@ Use Case:
 The written project takes text data as input and generates a file with term frequencies with highest repeated word in 1st line and so on. It also prints the top 10 TF (Term Frequency) words in the text data supplied.
 
 Sample Input:
-![](https://www.dropbox.com/s/40e4qikjd41a9yw/Lab2_Input.PNG?dl=0)
+![](https://www.dropbox.com/s/plnap8qnyvw3zh2/Lab2_Input.jpg?dl=0)
 
 Main Class Code:
 
-![](https://www.dropbox.com/s/3tmso05gua5booj/Lab2_Code.PNG?dl=0)
+![](https://www.dropbox.com/s/uqdeyuh9bx0u670/Lab2_Code.jpg?dl=0)
 
 Sample Output:
-![](https://www.dropbox.com/s/jopti1lae9z221f/Lab2_output1.PNG?dl=0)
+![](https://www.dropbox.com/s/gizy99ctje1joxy/Lab2_output1.jpg?dl=0)
 
 Top 10 TF words of text data:
-https://www.dropbox.com/s/svq4vple5zjnz77/Lab2_output2.PNG?dl=0
+![](https://www.dropbox.com/s/ajiordq9s2gmjly/Lab2_output2.jpg?dl=0)
