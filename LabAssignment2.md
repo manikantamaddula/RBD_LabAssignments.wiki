@@ -13,7 +13,6 @@ Use Case:
 The written project takes text data as input and generates a file with term frequencies with highest repeated word in 1st line and so on. It also prints the top 10 TF (Term Frequency) words in the text data supplied.
 
 Sample Input:
-
 https://www.dropbox.com/s/plnap8qnyvw3zh2/Lab2_Input.jpg?dl=0
 
 Main Class Code:
