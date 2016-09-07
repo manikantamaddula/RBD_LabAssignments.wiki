@@ -16,11 +16,9 @@ Sample Input:
 https://www.dropbox.com/s/plnap8qnyvw3zh2/Lab2_Input.jpg?dl=0
 
 Main Class Code:
-
 https://www.dropbox.com/s/uqdeyuh9bx0u670/Lab2_Code.jpg?dl=0
 
 Sample Output:
-
 https://www.dropbox.com/s/gizy99ctje1joxy/Lab2_output1.jpg?dl=0
 
 Top 10 TF words of text data:
