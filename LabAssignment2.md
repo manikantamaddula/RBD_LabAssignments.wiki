@@ -24,3 +24,7 @@ https://www.dropbox.com/s/gizy99ctje1joxy/Lab2_output1.jpg?dl=0
 Top 10 TF words of text data:
 
 https://www.dropbox.com/s/ajiordq9s2gmjly/Lab2_output2.jpg?dl=0
+
+Map Reduce Diagram:
+
+https://www.dropbox.com/s/cy65f1psv8022ct/Lab2_mapreduce.jpg?dl=0
