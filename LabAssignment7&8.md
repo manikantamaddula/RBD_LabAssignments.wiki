@@ -51,4 +51,4 @@ https://www.dropbox.com/s/l1e1g865nw6d9b1/lab7%20mongo2.JPG?dl=0
 
 
 
-Panapto Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5b9e60d7-b1ae-412c-9f41-ec47e0a52937
+Panapto Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=172628cb-93a4-4d7b-81c3-44310b659c06
